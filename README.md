@@ -91,4 +91,26 @@ Additionally, it simulates dealer subscription payments, including **auto-status
 ## **Postman / Swagger**
 - Postman Collection included in `/postman/DealerVehicleAPI.postman_collection.json`
 - Swagger UI:
-  
+
+
+<img width="1919" height="1036" alt="image" src="https://github.com/user-attachments/assets/5c082eee-edeb-4669-a719-80f58b35d323" />
+
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/9412985e-ece7-49d4-822a-a524ee9ae964" />
+
+<img width="1919" height="1033" alt="image" src="https://github.com/user-attachments/assets/44fb6cc9-8567-42a3-87d2-0f7e400a4bdf" />
+
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/6fa4937a-d197-4f5d-9a2e-0f93d529b2e9" />
+
+<img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/54fa1f71-e958-4882-ac46-8c6b111f52c5" />
+
+<img width="1919" height="1037" alt="image" src="https://github.com/user-attachments/assets/6775b444-0aaf-4000-9b2e-26091ae37f3c" />
+
+<img width="1919" height="1038" alt="image" src="https://github.com/user-attachments/assets/4edc3cbe-0421-452b-a642-37f1c8e509e8" />
+
+<img width="1919" height="806" alt="image" src="https://github.com/user-attachments/assets/2768e708-9156-4ad1-b94e-202cf98f88b7" />
+
+<img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/9d2ccc04-5731-48b4-914a-2f8967299a31" />
+
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/c85d1f5b-7447-4900-8653-091309da7921" />
+
+
